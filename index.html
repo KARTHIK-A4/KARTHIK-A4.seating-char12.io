@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seating Chart Generator</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container py-4">
+  <h3 class="mb-3">Seating Chart Generator</h3>
+
+  <div class="mb-3">
+    <label>Rows:</label>
+    <input type="number" id="rows" class="form-control" value="5" min="1" max="20">
+  </div>
+
+  <div class="mb-3">
+    <label>Columns:</label>
+    <input type="number" id="cols" class="form-control" value="6" min="1" max="20">
+  </div>
+
+  <div class="mb-3">
+    <label>Departments:</label>
+    <div id="deptList" class="mb-2"></div>
+    <button id="addDept" class="btn btn-sm btn-outline-primary">+ Add Department</button>
+  </div>
+
+  <div class="d-flex gap-2 mb-3">
+    <button id="generate" class="btn btn-primary">Generate</button>
+    <button id="shuffle" class="btn btn-secondary">Shuffle</button>
+    <button id="download" class="btn btn-success">Download</button>
+    <button id="reset" class="btn btn-outline-danger">Reset</button>
+  </div>
+
+  <div id="chart" class="chart-wrap"></div>
+  <div id="message" class="mt-3"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
